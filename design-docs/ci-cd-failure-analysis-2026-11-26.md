@@ -246,3 +246,73 @@ Git commit. A controlled real email test requires explicit authorization to send
   in the downloaded diagnostics; its specific source and listing are unconfirmed.
 - No fixes, workflow reruns, deployments, secret changes, or real emails were
   performed as part of this analysis.
+
+## Follow-up: committed fix and live workflow verification
+
+The initial investigation above was read-only. In the subsequent authorized
+repair, commit [`8650e22`](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/commit/8650e22497defcf97ae8538aab1d057ee9e1a781)
+added null-safe optional text normalization and seven regression tests, together
+with this analysis document. Missing/null optional text now becomes an empty
+string; malformed non-string values raise a field-specific `ValueError`.
+Required source-field validation remains unchanged.
+
+Local validation passed all 41 Python tests on Python 3.14. Comparing all 1,306
+existing local listings with the previous implementation produced identical
+normalized output. All 1,306 also normalized successfully after explicitly setting
+`property_type` to null. Tests include writing and checking a SQLite snapshot in
+a temporary directory without modifying repository snapshots or making network
+requests.
+
+The fix was pushed to `main`, and a new manual refresh was dispatched:
+[run 45899613179](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45899613179).
+Its `Test refresh safeguards` step passed on the GitHub runner's Python 3.12.
+Vercel also reported a successful deployment of commit `8650e22`.
+
+The live refresh then passed the entire scrape/normalize/geocode/snapshot
+validation step and committed **1,331 listings** in
+[`1fd75f6`](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/commit/1fd75f6d5ab7d4501342e38a19128e2984977760)
+at `2026-11-26T21:44:50Z`. The published receipt records run ID
+`45899613179.1`, snapshot date `2026-11-26`, and SHA-256
+`1c390787f83ab2e0d05083b2e2ef1e3df48439b773be1394f0d451f87246d780`.
+All nine sources succeeded on their first attempt. This verifies the
+normalization fix against a real GitHub Actions refresh, not just local tests.
+
+The newly committed raw data also identifies a concrete null-valued input:
+`data/green_street_raw.json` contains one `property_type: null` record, for
+`1 O'Neil Ct, Champaign, IL 61820` (`2 Bedroom`). The fixed normalizer accepted
+this record. This identifies the condition in the new run; the original failed
+run's staged payload was not retained for an exact record-by-record comparison.
+
+### Railway inspection
+
+Read-only inspection of the Railway production service established:
+
+- Project: `proactive-recreation`; service: `alluring-joy`.
+- The active deployment was `9a655fb5-149b-40a4-a220-17d3ae424e3a`, with commit
+  `5a012c54cf9044a0d159c516544d1aec0b882a5d` (`data: refresh listings 2026-11-14`).
+- The service source and repository picker still displayed
+  `emmazhang-ai-sde/uiuc-housing-serach-website`; the current GitHub repository
+  name is `shuyangzhang-sde/uiuc-housing-serach-website`.
+- GitHub resolves both names to the same repository ID, `1246303760`, and the
+  same current `main` commit. These are not two separate repositories.
+- The connected branch is `main`, automatic deployment is enabled, `Wait for CI`
+  is disabled, and no watch-path filters were listed.
+- Deployment history, with skipped deployments visible, did not contain the
+  recent pushed commit during inspection.
+- The direct Railway endpoint and the public site's status proxy returned the
+  same November 14 data and older response schema. This rules out a mismatch
+  introduced only by the site's proxy for these requests.
+
+The confirmed blocker is that the Railway service has not created a deployment
+for the newer GitHub commits. A stale repository/integration binding after the
+repository owner-name change is a leading hypothesis, not a verified root cause.
+There is no new Railway build failure log for those commits to analyze because
+no corresponding deployment appears in the inspected history.
+
+The next deployment action is to refresh/reconnect the existing repository
+integration, verify access to the same repository under its current name, and
+deploy the latest `main` commit. Railway's
+[GitHub autodeploy troubleshooting guide](https://docs.railway.com/deployments/github-autodeploys)
+also recommends checking GitHub access, deployment history, watch paths, and
+webhook service status. Repository connection, permissions, and production
+settings were not changed during this inspection.
