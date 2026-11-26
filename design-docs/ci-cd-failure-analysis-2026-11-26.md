@@ -316,3 +316,156 @@ deploy the latest `main` commit. Railway's
 also recommends checking GitHub access, deployment history, watch paths, and
 webhook service status. Repository connection, permissions, and production
 settings were not changed during this inspection.
+
+## Follow-up: production deployment repair
+
+The manual refresh above ultimately failed its production verification at
+`2026-11-26T21:59:51Z`: it expected `45899613179.1`, while production still
+reported no refresh ID. Its failure-notification job also failed because
+`REFRESH_ALERT_TO` remained unset. Normalization and data publication had already
+completed successfully.
+
+After explicit authorization to reconnect and deploy, the existing Railway
+service's repository source was changed from the old owner name to
+`shuyangzhang-sde/uiuc-housing-serach-website`, keeping the same repository,
+production service, and `main` branch. The reviewed staged change contained only
+the repository source setting. Applying it created deployment
+`f7cffcf1-d590-4c1d-ae7a-9a0c355188a9` for commit `12b1bd6`.
+
+### Additional blocker: Node auto-detection for the Python backend
+
+The newly available build logs showed this Nixpacks plan:
+
+```text
+setup    nodejs_24, npm-9_x
+install  npm ci
+build    npm run build
+start    uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+```
+
+The repository root now contains an npm workspace. Automatic detection selected
+Node for a service that needs Python and Uvicorn, leaving no Python dependency
+installation in the build plan. This is separate from the stale source connection.
+
+Commit `9518b6e` makes the backend build explicit:
+
+- `railway.toml` selects `DOCKERFILE` and `Dockerfile.backend`.
+- The Dockerfile uses Python 3.12 and installs `requirements-backend.txt`, which
+  contains the FastAPI runtime dependencies already used by this project.
+- It copies backend code, pipeline helpers, configuration, and accepted snapshots.
+  A Dockerfile-specific context allowlist excludes local environment files and
+  frontend/mobile dependencies.
+- Uvicorn uses Railway's `PORT`; the existing production healthcheck is retained.
+
+This uses Railway's documented
+[Dockerfile build configuration](https://docs.railway.com/config-as-code/reference).
+The existing broader requirements file remains available for local tools and
+scraping; the backend image installs its dedicated runtime requirements.
+
+Local verification built a Linux amd64 image, passed all nine existing backend
+authentication/event tests inside the Python 3.12 container, checked the snapshot
+hash/run ID and fresh status through FastAPI, and started the image's actual CMD
+with `PORT=8080`. An HTTP request to that running container returned 1,331 listings
+and refresh ID `45899613179.1`; unauthenticated listing access remained rejected.
+The temporary verification container was stopped and removed afterward.
+
+### Docker start-command correction
+
+The automatic deployment of `9518b6e`,
+`77495437-da02-4ab6-8e3c-3b7f6d2ce15b`, built and published the Python image.
+Its startup logs then exposed a Docker-specific override problem:
+
+```text
+Error: Invalid value for '--port': '$PORT' is not a valid integer.
+```
+
+Railway's configured start-command override passed `$PORT` literally rather than
+using the Dockerfile's shell-based CMD. Commit `65bef8c` therefore wraps the
+configured override in `sh -c` with `exec` and `${PORT:-8080}`. Running that exact
+TOML command in the tested image with a non-default `PORT=8091` successfully
+served `/api/status` over HTTP. The temporary container was stopped and removed.
+
+An intermediate refresh run (`45904976009`) was canceled after the startup fix
+advanced `main`, so it would not attempt to push data from its older checkout.
+A fresh manual run on the final startup-fix commit was dispatched:
+[45905145501](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45905145501).
+
+### Production recovery verified
+
+Railway automatically deployed `65bef8c` as
+`9bbd8b5e-f65f-476a-b044-287f798e3f76`; the dashboard reported an active,
+successful deployment. Both the direct Railway URL and
+`https://illinirent.com/api/status` then returned:
+
+```json
+{
+  "last_scraped": "2026-11-26",
+  "listing_count": 1331,
+  "refresh_run_id": "45899613179.1",
+  "freshness_state": "fresh"
+}
+```
+
+The example above selects and flattens the nested refresh/freshness fields for
+readability. Running `python scripts/refresh_ops.py verify --timeout 60` against
+the real public endpoint passed, including refresh ID, snapshot hash, and
+freshness checks.
+
+The independent
+[freshness-monitor workflow, run 45905296954](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45905296954),
+was also manually dispatched and completed successfully. No alert-recipient
+secret was added, so this successful healthy-state check does not establish that
+failure email delivery is configured.
+
+### Full refresh and subsequent rollout
+
+Run `45905145501` passed scraping, normalization, geocoding, and snapshot
+validation, then published data commit `b493c74`. Its new refresh ID is
+`45905145501.1` and snapshot SHA-256 is
+`c379975af985fe3e47aee550101b0a82ea3a619e8aa53a5a2500307ffb21bcc7`.
+Railway automatically received the bot's push and created deployment
+`eb57abe1-5a41-4e9c-9d76-27e1c0ac5e7f`, proving that automatic triggering was
+working again.
+
+That deployment initialized in 13 seconds and built in 16 seconds, but failed
+after 5 minutes 28 seconds at **Create container**, before application logs or
+healthchecks started. Railway reported: "An unknown error occurred." This is a
+separate rollout failure; the available evidence does not establish its internal
+platform cause. The previous healthy production deployment remained available.
+One redeployment of the same commit and configuration was requested to retry
+container creation without changing application code.
+
+### Final result
+
+The same-configuration deployment retry succeeded. At
+`2026-11-26T22:42:13Z`, Actions printed:
+
+```text
+Production serves verified refresh 45905145501.1
+```
+
+[Refresh run 45905145501](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45905145501)
+completed with **success**. The refresh job passed all steps, including safeguards,
+real scraping/normalization, data commit, production verification, and diagnostics
+upload; the failure-notification job was skipped. Both the direct Railway backend
+and the public status proxy were independently checked and served **1,331
+listings**, refresh ID `45905145501.1`, the exact expected database hash, and
+`fresh` status.
+
+The verified outcome is that normalization handles the real null input, the
+Railway repository connection now triggers on pushes, the backend builds with
+Python, the configured start command expands its port correctly, and the latest
+refresh reaches production. One automatic data rollout encountered a Railway
+container-creation error and required a manual same-configuration retry; this
+run therefore does not establish that platform rollout errors cannot recur.
+
+Remaining operational configuration is unchanged:
+
+- `REFRESH_ALERT_TO` is still missing, so failure email delivery remains
+  unconfigured even though healthy monitoring now passes.
+- `REFRESH_HEARTBEAT_URL` is still missing. The heartbeat step succeeded by
+  emitting its documented warning and skipping the external check-in; no
+  external dead-man monitor was verified.
+
+No email was sent and no alert-recipient, heartbeat, access-permission, or
+authentication setting was changed during the deployment repair.
