@@ -1,84 +1,84 @@
 {
-  "completed_at": "2026-11-20T19:35:48+00:00",
-  "last_data_change_at": "2026-11-20T19:35:48+00:00",
-  "run_id": "44802720313.1",
+  "completed_at": "2026-11-26T21:44:49+00:00",
+  "last_data_change_at": "2026-11-26T21:44:49+00:00",
+  "run_id": "45899613179.1",
   "schedule": {
     "cron": "0 6 * * *",
     "timezone": "America/Chicago"
   },
   "schema_version": 1,
-  "snapshot_date": "2026-11-20",
-  "snapshot_sha256": "b2c04804c95ac3525c0fc6d02b954cd613a502526799ea5dae234b63f40171bf",
+  "snapshot_date": "2026-11-26",
+  "snapshot_sha256": "1c390787f83ab2e0d05083b2e2ef1e3df48439b773be1394f0d451f87246d780",
   "sources": {
     "bankier": {
       "attempts": 1,
       "company": "Bankier Apartments",
-      "last_attempt_at": "2026-11-20T19:31:03+00:00",
-      "last_successful_check_at": "2026-11-20T19:31:03+00:00",
+      "last_attempt_at": "2026-11-26T21:40:07+00:00",
+      "last_successful_check_at": "2026-11-26T21:40:07+00:00",
       "listing_count": 28,
       "status": "success"
     },
     "green_street": {
       "attempts": 1,
       "company": "Green Street Realty",
-      "last_attempt_at": "2026-11-20T19:32:07+00:00",
-      "last_successful_check_at": "2026-11-20T19:32:07+00:00",
-      "listing_count": 510,
+      "last_attempt_at": "2026-11-26T21:41:11+00:00",
+      "last_successful_check_at": "2026-11-26T21:41:11+00:00",
+      "listing_count": 526,
       "status": "success"
     },
     "jsj": {
       "attempts": 1,
       "company": "JSJ Property Management",
-      "last_attempt_at": "2026-11-20T19:32:08+00:00",
-      "last_successful_check_at": "2026-11-20T19:32:08+00:00",
-      "listing_count": 82,
+      "last_attempt_at": "2026-11-26T21:41:11+00:00",
+      "last_successful_check_at": "2026-11-26T21:41:11+00:00",
+      "listing_count": 81,
       "status": "success"
     },
     "mhm": {
       "attempts": 1,
       "company": "MHM Properties",
-      "last_attempt_at": "2026-11-20T19:35:07+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:07+00:00",
+      "last_attempt_at": "2026-11-26T21:44:06+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:06+00:00",
       "listing_count": 37,
       "status": "success"
     },
     "octave": {
       "attempts": 1,
       "company": "Octave",
-      "last_attempt_at": "2026-11-20T19:35:09+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:09+00:00",
+      "last_attempt_at": "2026-11-26T21:44:07+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:07+00:00",
       "listing_count": 11,
       "status": "success"
     },
     "roland": {
       "attempts": 1,
       "company": "Roland Realty",
-      "last_attempt_at": "2026-11-20T19:35:40+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:40+00:00",
+      "last_attempt_at": "2026-11-26T21:44:38+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:38+00:00",
       "listing_count": 102,
       "status": "success"
     },
     "seven07": {
       "attempts": 1,
       "company": "Seven07",
-      "last_attempt_at": "2026-11-20T19:35:41+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:41+00:00",
+      "last_attempt_at": "2026-11-26T21:44:38+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:38+00:00",
       "listing_count": 12,
       "status": "success"
     },
     "smile": {
       "attempts": 1,
       "company": "Smile Student Living",
-      "last_attempt_at": "2026-11-20T19:35:42+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:42+00:00",
-      "listing_count": 134,
+      "last_attempt_at": "2026-11-26T21:44:39+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:39+00:00",
+      "listing_count": 142,
       "status": "success"
     },
     "universities_group": {
       "attempts": 1,
       "company": "Universities Group",
-      "last_attempt_at": "2026-11-20T19:35:48+00:00",
-      "last_successful_check_at": "2026-11-20T19:35:48+00:00",
+      "last_attempt_at": "2026-11-26T21:44:48+00:00",
+      "last_successful_check_at": "2026-11-26T21:44:48+00:00",
       "listing_count": 392,
       "status": "success"
     }
