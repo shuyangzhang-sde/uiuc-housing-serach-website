@@ -1,0 +1,13 @@
+# Send only backend runtime files and accepted snapshots to the builder.
+**
+!Dockerfile.backend
+!requirements-backend.txt
+!config.py
+!backend/
+!backend/**
+!pipeline/
+!pipeline/**
+!snapshots/
+!snapshots/**
+**/__pycache__/
+**/*.pyc
