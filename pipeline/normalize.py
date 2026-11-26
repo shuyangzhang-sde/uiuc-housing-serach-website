@@ -20,6 +20,16 @@ SNAPSHOTS_DIR.mkdir(exist_ok=True)
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
 
+def optional_text(record: dict, field: str) -> str:
+    """Treat missing/null optional text as empty, without coercing malformed data."""
+    value = record.get(field)
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        raise ValueError(f"{field}: expected a string or null")
+    return value.strip()
+
+
 def parse_price_range(value: str) -> tuple[int | None, int | None]:
     """
     Parse a price string into a (low, high) integer pair.
@@ -135,23 +145,25 @@ def normalize(record: dict) -> dict:
 
     company      = record.get("company", "").strip()
     address      = record.get("address", "").strip()
-    unit_type    = record.get("unit_type", "").strip()
+    unit_type    = optional_text(record, "unit_type")
     beds         = record.get("beds", "")
     baths        = record.get("baths", "")
     sqft         = record.get("sqft", "")
     availability = record.get("availability", "").strip()
-    area         = record.get("area", "").strip()
+    area         = optional_text(record, "area")
     roommate     = record.get("roommate_match", False)
     url          = record.get("url", "").strip()
-    photo_url            = record.get("photo_url", "").strip()
-    availability_summary = record.get("availability_summary", "").strip()
+    photo_url            = optional_text(record, "photo_url")
+    availability_summary = optional_text(record, "availability_summary")
     # GSR uses "subtitle"; UG uses "tagline" — accept either
-    tagline              = (record.get("tagline") or record.get("subtitle") or "").strip()
-    description          = record.get("description", "").strip()
-    amenities            = record.get("amenities", "").strip()
-    lease_dates          = record.get("lease_dates", "").strip()
-    utility_fees         = record.get("utility_fees", "").strip()
-    brochure_url         = record.get("brochure_url", "").strip()
+    tagline              = optional_text(record, "tagline")
+    subtitle             = optional_text(record, "subtitle")
+    tagline              = tagline if record.get("tagline") else subtitle
+    description          = optional_text(record, "description")
+    amenities            = optional_text(record, "amenities")
+    lease_dates          = optional_text(record, "lease_dates")
+    utility_fees         = optional_text(record, "utility_fees")
+    brochure_url         = optional_text(record, "brochure_url")
 
     availability         = apply_fall_window(company, availability)
     availability_summary = apply_fall_window(company, availability_summary)
@@ -181,7 +193,7 @@ def normalize(record: dict) -> dict:
         "company":            company,
         "address":            address,
         "area":               area,
-        "property_type":      infer_property_type(unit_type, record.get("property_type", "").strip()),
+        "property_type":      infer_property_type(unit_type, optional_text(record, "property_type")),
         "roommate_match":     1 if roommate else 0,
         "unit_type":          unit_type,
         "beds":               parse_int(beds),
