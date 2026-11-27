@@ -496,11 +496,68 @@ it did not retrieve the encrypted GitHub Actions API-key secret. The Actions
 recipient and sender settings were independently confirmed present.
 
 For the external dead-man monitor, the operator approved Healthchecks.io's free
-plan and registration using the alert mailbox. A magic login link was requested;
-account authentication must be completed by the operator because the connected
-mail account is a different address. No heartbeat URL has been configured yet.
-The intended check is the existing daily `0 6 * * *` schedule in
-`America/Chicago`, with a 12-hour grace window for scheduler delays and refresh
-completion. The workflow will ping only after production delivery verification.
-The ping URL will be stored in the `REFRESH_HEARTBEAT_URL` Actions secret, not in
-repository files or this document.
+plan and registration using the alert mailbox, completed login, and supplied the
+new check's ping URL. The agent's browser did not share that login session, so
+check creation was completed by the operator. The requested schedule is the
+existing daily `0 6 * * *` schedule in `America/Chicago`, with a 12-hour grace
+window for scheduler delays and refresh completion. The saved schedule and email
+integration in Healthchecks.io were not independently inspected by the agent.
+
+The supplied URL was saved as the repository Actions secret
+`REFRESH_HEARTBEAT_URL`; its presence was confirmed without printing its value.
+The URL is not stored in repository files or this document. The workflow sends
+the success ping only after production delivery verification.
+
+A new manual end-to-end refresh was dispatched to verify the configured secret
+from the actual GitHub runner:
+[run 45915114364](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45915114364).
+
+That run encountered an independent Green Street failure before normalization:
+Playwright timed out waiting 30 seconds for visible
+`div.property-outer-wrapper` elements on each of three attempts. The refresh was
+rejected, data publication and production verification were skipped, and the
+success heartbeat was correctly skipped. The failure-notification job succeeded
+using the actual Actions secrets and sender variable. Resend also reported the
+corresponding failure email as `delivered`, verifying the real Actions alert
+path in addition to the earlier locally initiated test.
+
+The external check URL was separately tested with a neutral `/log` request.
+Healthchecks returned HTTP 200 and `OK`, confirming the check exists and accepts
+requests. The documented
+[log endpoint](https://healthchecks.io/docs/http_api/) records connectivity
+diagnostics without signaling refresh success or failure or changing check
+status. No success signal was sent for the failed refresh.
+
+One new manual run on a fresh runner was started to distinguish a transient
+source/network failure from a repeatable issue:
+[45915732564](https://github.com/shuyangzhang-sde/uiuc-housing-serach-website/actions/runs/45915732564).
+
+### Heartbeat verification completed
+
+The fresh-runner retry completed successfully. Green Street and all remaining
+sources passed, and the workflow validated **1,331 listings**. At
+`2026-11-27T00:22:44Z`, the production verification step confirmed refresh ID
+`45915732564.1`, followed immediately by:
+
+```text
+External success heartbeat delivered.
+```
+
+The heartbeat step used the actual `REFRESH_HEARTBEAT_URL` Actions secret and
+received HTTP 200 from the configured endpoint. The missing-configuration warning
+was absent. The earlier neutral `/log` test independently confirmed that the
+provided check exists and accepts requests. The public production endpoint was
+also checked and returned this exact refresh ID, 1,331 listings, the expected
+database hash, and `fresh` status.
+
+Data was committed as `10ebe7d`; no application-code changes were needed for
+the retry. The successful retry does not identify the precise cause of the
+earlier Green Street timeout, but it confirms the issue was not persistent on
+the fresh runner.
+
+Operational configuration is now present: `REFRESH_ALERT_TO` and
+`REFRESH_HEARTBEAT_URL` are repository Actions secrets, and
+`RESEND_FROM_ADDRESS` is an Actions variable using the verified sending domain.
+Actual Actions failure email delivery and success heartbeat delivery have both
+been exercised. An intentionally overdue Healthchecks alert was not simulated;
+the service's schedule and notification-channel settings remain operator-managed.
