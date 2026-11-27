@@ -469,3 +469,38 @@ Remaining operational configuration is unchanged:
 
 No email was sent and no alert-recipient, heartbeat, access-permission, or
 authentication setting was changed during the deployment repair.
+
+## Follow-up: operational alert configuration
+
+After the deployment repair, the operator supplied an alert recipient and
+authorized one test email. `REFRESH_ALERT_TO` was saved as a repository Actions
+secret. The recipient address is intentionally not included in this public
+document.
+
+The first send attempt exposed an additional sender-domain issue: the default
+`hello@illinirent.com` address was rejected by Resend with HTTP 403. Read-only
+inspection of the existing Resend account showed that the project's older
+`uiuc-housing-ai.com` domain still had verified DKIM and sending SPF records.
+Its separate receiving record was failed, but sending remained enabled.
+
+The repository Actions variable `RESEND_FROM_ADDRESS` was therefore set to
+`IlliniRent <hello@uiuc-housing-ai.com>`, using the existing verified sending
+domain without changing DNS. The same operational email helper then sent the
+authorized, clearly labeled test message. Resend's sent-email API reported
+`last_event: delivered` at the subsequent check. This confirms acceptance by the
+recipient's mail server, not whether the operator opened it or whether it was
+placed in the inbox instead of spam.
+
+The email test used the existing local Resend credential and operational helper;
+it did not retrieve the encrypted GitHub Actions API-key secret. The Actions
+recipient and sender settings were independently confirmed present.
+
+For the external dead-man monitor, the operator approved Healthchecks.io's free
+plan and registration using the alert mailbox. A magic login link was requested;
+account authentication must be completed by the operator because the connected
+mail account is a different address. No heartbeat URL has been configured yet.
+The intended check is the existing daily `0 6 * * *` schedule in
+`America/Chicago`, with a 12-hour grace window for scheduler delays and refresh
+completion. The workflow will ping only after production delivery verification.
+The ping URL will be stored in the `REFRESH_HEARTBEAT_URL` Actions secret, not in
+repository files or this document.
