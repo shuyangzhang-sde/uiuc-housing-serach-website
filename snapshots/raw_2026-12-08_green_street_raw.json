@@ -3227,7 +3227,7 @@
     "sqft": "",
     "price_total": "1400",
     "price_per_bed": "700",
-    "availability": "March",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/107-n-walnut-st",
     "photo_url": "https://www.greenstrealty.com/image/19238/1800",
     "subtitle": null,
@@ -3236,7 +3236,7 @@
     "lease_dates": "",
     "utility_fees": "",
     "brochure_url": "",
-    "text": "107 N. Walnut St., Champaign, IL 61820. 2 Bedroom: 2 bed, 2.0 bath. Price: $700/bed per month, $1400/month total. Availability: March. Area: off-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/107-n-walnut-st",
+    "text": "107 N. Walnut St., Champaign, IL 61820. 2 Bedroom: 2 bed, 2.0 bath. Price: $700/bed per month, $1400/month total. Availability: Leased. Area: off-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/107-n-walnut-st",
     "detail_ok": true
   },
   {
@@ -3587,7 +3587,7 @@
     "sqft": "",
     "price_total": "1250",
     "price_per_bed": "625",
-    "availability": "August 2027",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/1305-w-columbia-ave",
     "photo_url": "https://www.greenstrealty.com/image/19243/1800",
     "subtitle": "CLOSE TO DOWNTOWN CHAMPAGIN",
@@ -3596,7 +3596,7 @@
     "lease_dates": "",
     "utility_fees": "",
     "brochure_url": "https://www.greenstrealty.com/file/709",
-    "text": "1305 W. Columbia Ave, Champaign, IL 61821. 2 Bedroom: 2 bed, 1.0 bath. Price: $625/bed per month, $1250/month total. Availability: August 2027. Area: off-campus. CLOSE TO DOWNTOWN CHAMPAGIN. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/1305-w-columbia-ave",
+    "text": "1305 W. Columbia Ave, Champaign, IL 61821. 2 Bedroom: 2 bed, 1.0 bath. Price: $625/bed per month, $1250/month total. Availability: Leased. Area: off-campus. CLOSE TO DOWNTOWN CHAMPAGIN. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/1305-w-columbia-ave",
     "detail_ok": true
   },
   {
@@ -3827,7 +3827,7 @@
     "sqft": "1400",
     "price_total": "1650",
     "price_per_bed": "550",
-    "availability": "May",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/1717-coronado-drive",
     "photo_url": "https://www.greenstrealty.com/image/15879/1800",
     "subtitle": null,
@@ -3836,7 +3836,7 @@
     "lease_dates": "",
     "utility_fees": "",
     "brochure_url": "",
-    "text": "1717 Coronado Drive, Champaign, IL 61820. 3 Bedroom: 3 bed, 2.0 bath, 1400 sqft. Price: $550/bed per month, $1650/month total. Availability: May. Area: off-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/1717-coronado-drive",
+    "text": "1717 Coronado Drive, Champaign, IL 61820. 3 Bedroom: 3 bed, 2.0 bath, 1400 sqft. Price: $550/bed per month, $1650/month total. Availability: Leased. Area: off-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/1717-coronado-drive",
     "detail_ok": true
   },
   {
@@ -4269,30 +4269,6 @@
     "utility_fees": "",
     "brochure_url": "https://www.greenstrealty.com/file/593",
     "text": "200 S Vine St, Urbana, IL 61802. 2 Bedroom (Available June): 2 bed, 2.5 bath. Price: $997.50/bed per month, $1995/month total. Availability: June. Area: off-campus. GREAT URBANA LOCATION!. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/200-s-vine-st",
-    "detail_ok": true
-  },
-  {
-    "company": "Green Street Realty",
-    "address": "200 S Vine St, Urbana, IL 61802",
-    "area": "off-campus",
-    "property_type": "Apartment",
-    "roommate_match": false,
-    "unit_type": "2 Bedroom (Available July)",
-    "beds": "2",
-    "baths": "2.5",
-    "sqft": "",
-    "price_total": "1825",
-    "price_per_bed": "912.50",
-    "availability": "July",
-    "url": "https://www.greenstrealty.com/properties/profile/200-s-vine-st",
-    "photo_url": "https://www.greenstrealty.com/image/19088/1800",
-    "subtitle": "GREAT URBANA LOCATION!",
-    "description": "Amazing Townhome Units\nGreat Location Close to Downtown Urbana\nCarpet in Bedrooms\nPlank Flooring Throughout with Carpet in Bedrooms\nGranite Counter Tops\nStainless Steel Appliance Package\nBacksplash in Kitchen",
-    "amenities": "",
-    "lease_dates": "",
-    "utility_fees": "",
-    "brochure_url": "https://www.greenstrealty.com/file/593",
-    "text": "200 S Vine St, Urbana, IL 61802. 2 Bedroom (Available July): 2 bed, 2.5 bath. Price: $912.50/bed per month, $1825/month total. Availability: July. Area: off-campus. GREAT URBANA LOCATION!. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/200-s-vine-st",
     "detail_ok": true
   },
   {
@@ -9587,7 +9563,7 @@
     "sqft": "1900",
     "price_total": "1850",
     "price_per_bed": "370",
-    "availability": "August 2027",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/605-s-elm-st",
     "photo_url": "https://www.greenstrealty.com/image/9607/1800",
     "subtitle": "GREAT GROUP HOUSE",
@@ -9596,7 +9572,7 @@
     "lease_dates": "8/18/27-7/31/28",
     "utility_fees": "",
     "brochure_url": "",
-    "text": "605 S. Elm St, Champaign, IL 61820. 5 Bedroom: 5+ bed, 2.0 bath, 1900 sqft. Price: $370/bed per month, $1850/month total. Availability: August 2027. Area: on-campus. GREAT GROUP HOUSE. Amenities: Washer/Dryer In Unit. Lease dates: 8/18/27-7/31/28. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/605-s-elm-st",
+    "text": "605 S. Elm St, Champaign, IL 61820. 5 Bedroom: 5+ bed, 2.0 bath, 1900 sqft. Price: $370/bed per month, $1850/month total. Availability: Leased. Area: on-campus. GREAT GROUP HOUSE. Amenities: Washer/Dryer In Unit. Lease dates: 8/18/27-7/31/28. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/605-s-elm-st",
     "detail_ok": true
   },
   {
@@ -9779,7 +9755,7 @@
     "sqft": "1200",
     "price_total": "1495",
     "price_per_bed": "498.33",
-    "availability": "June",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/611-breen",
     "photo_url": "https://www.greenstrealty.com/image/15898/1800",
     "subtitle": null,
@@ -9788,7 +9764,7 @@
     "lease_dates": "",
     "utility_fees": "",
     "brochure_url": "",
-    "text": "611 Breen, Champaign, IL 61820. 3 Bedroom: 3 bed, 1.0 bath, 1200 sqft. Price: $498.33/bed per month, $1495/month total. Availability: June. Area: on-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/611-breen",
+    "text": "611 Breen, Champaign, IL 61820. 3 Bedroom: 3 bed, 1.0 bath, 1200 sqft. Price: $498.33/bed per month, $1495/month total. Availability: Leased. Area: on-campus. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/611-breen",
     "detail_ok": true
   },
   {
@@ -10355,7 +10331,7 @@
     "sqft": "",
     "price_total": "2300",
     "price_per_bed": "575",
-    "availability": "August 2027",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/709-w-green-st",
     "photo_url": "https://www.greenstrealty.com/image/16216/1800",
     "subtitle": "CARRIAGE LANE APARTMENTS",
@@ -10364,7 +10340,7 @@
     "lease_dates": "8/18/27-7/31/28 (Payments are based on a 12 intsallment lease)",
     "utility_fees": "of $45 per bed will be assessed for internet, trash, recycling and UC Sanitary",
     "brochure_url": "",
-    "text": "709 W Green St, Urbana, IL 61802. 4 Bedroom: 4 bed, 2.0 bath. Price: $575/bed per month, $2300/month total. Availability: August 2027. Area: on-campus. CARRIAGE LANE APARTMENTS. Amenities: Covered Parking, Washer/Dryer In Unit. Lease dates: 8/18/27-7/31/28 (Payments are based on a 12 intsallment lease). Utility fee: of $45 per bed will be assessed for internet, trash, recycling and UC Sanitary. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/709-w-green-st",
+    "text": "709 W Green St, Urbana, IL 61802. 4 Bedroom: 4 bed, 2.0 bath. Price: $575/bed per month, $2300/month total. Availability: Leased. Area: on-campus. CARRIAGE LANE APARTMENTS. Amenities: Covered Parking, Washer/Dryer In Unit. Lease dates: 8/18/27-7/31/28 (Payments are based on a 12 intsallment lease). Utility fee: of $45 per bed will be assessed for internet, trash, recycling and UC Sanitary. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/709-w-green-st",
     "detail_ok": true
   },
   {
@@ -10403,7 +10379,7 @@
     "sqft": "500",
     "price_total": "825",
     "price_per_bed": "",
-    "availability": "August 2027",
+    "availability": "Leased",
     "url": "https://www.greenstrealty.com/properties/profile/712-w-elm-st",
     "photo_url": "https://www.greenstrealty.com/image/15615/1800",
     "subtitle": "CLOSE TO CAMPUS AND BUS LINES",
@@ -10412,7 +10388,7 @@
     "lease_dates": "8/18/27-7/31/28 (Payments are based on a 12 intsallment lease)",
     "utility_fees": "of $45 per bed will be assessed for Internet, Trash, Recycling and UC Sanitary",
     "brochure_url": "",
-    "text": "712 W Elm St, Urbana, IL 61802. Studio: studio bed, 1.0 bath, 500 sqft. Price: $/bed per month, $825/month total. Availability: August 2027. Area: on-campus. CLOSE TO CAMPUS AND BUS LINES. Amenities: Covered Parking, Laundry In Building, Balcony. Lease dates: 8/18/27-7/31/28 (Payments are based on a 12 intsallment lease). Utility fee: of $45 per bed will be assessed for Internet, Trash, Recycling and UC Sanitary. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/712-w-elm-st",
+    "text": "712 W Elm St, Urbana, IL 61802. Studio: studio bed, 1.0 bath, 500 sqft. Price: $/bed per month, $825/month total. Availability: Leased. Area: on-campus. CLOSE TO CAMPUS AND BUS LINES. Amenities: Covered Parking, Laundry In Building, Balcony. Lease dates: 8/18/27-7/31/28 (Payments are based on a 12 intsallment lease). Utility fee: of $45 per bed will be assessed for Internet, Trash, Recycling and UC Sanitary. Company: Green Street Realty. Link: https://www.greenstrealty.com/properties/profile/712-w-elm-st",
     "detail_ok": true
   },
   {
