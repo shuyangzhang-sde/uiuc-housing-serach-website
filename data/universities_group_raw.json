@@ -9,8 +9,8 @@
     "beds": "4",
     "baths": "4",
     "sqft": "",
-    "price_total": "3980",
-    "price_per_bed": "995",
+    "price_total": "4280",
+    "price_per_bed": "1070",
     "availability": "Available August 2027, WINTER BREAK SPECIALS!, August \u2013 Individual Leases",
     "url": "https://ugroupcu.com/property-details/60-e-green",
     "photo_url": "https://admin.ugroupcu.com/property_images/property/thumb/8f15bce02086e7ec184ef9c342a67de7exterior-1--2-.webp",
@@ -23,7 +23,7 @@
     "brochure_url": "https://admin.ugroupcu.com/property_images/property/floorplan/82305f75699d71818c063a4598b866b6type-4bra-1464-sf.webp",
     "lat": "40.110380",
     "lng": "-88.238930",
-    "text": "60 E Green St, Champaign, IL, 61820. 4 bedroom: 4 bed, 4 bath. Price: $995/bed per month, $3980/month total. Availability: Available August 2027, WINTER BREAK SPECIALS!, August \u2013 Individual Leases. Area: South Campus (Urbana), North Campus (Near Niemanns), Downtown Champaign, East Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/60-e-green"
+    "text": "60 E Green St, Champaign, IL, 61820. 4 bedroom: 4 bed, 4 bath. Price: $1070/bed per month, $4280/month total. Availability: Available August 2027, WINTER BREAK SPECIALS!, August \u2013 Individual Leases. Area: South Campus (Urbana), North Campus (Near Niemanns), Downtown Champaign, East Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/60-e-green"
   },
   {
     "company": "Universities Group",
@@ -1023,8 +1023,8 @@
     "beds": "0",
     "baths": "1",
     "sqft": "",
-    "price_total": "950",
-    "price_per_bed": "950",
+    "price_total": "1099",
+    "price_per_bed": "1099",
     "availability": "Immediate Move-In :  Move-In Today!, Available January 2027",
     "url": "https://ugroupcu.com/property-details/509-s-first-champaign",
     "photo_url": "https://admin.ugroupcu.com/property_images/property/thumb/c86cbb7393ccb7615f0a1b81b06930521.jpg",
@@ -1037,7 +1037,7 @@
     "brochure_url": "https://admin.ugroupcu.com/property_images/property/floorplan/7788e304d0227b6e955bc6427eead25afloor.jpeg",
     "lat": "40.111086",
     "lng": "-88.239141",
-    "text": "509 S. First, Champaign, IL, 61820. Luxury Studio: 0 bed, 1 bath. Price: $950/bed per month, $950/month total. Availability: Immediate Move-In :  Move-In Today!, Available January 2027. Area: South Campus (Champaign), North Campus (Near Niemanns), West Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/509-s-first-champaign"
+    "text": "509 S. First, Champaign, IL, 61820. Luxury Studio: 0 bed, 1 bath. Price: $1099/bed per month, $1099/month total. Availability: Immediate Move-In :  Move-In Today!, Available January 2027. Area: South Campus (Champaign), North Campus (Near Niemanns), West Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/509-s-first-champaign"
   },
   {
     "company": "Universities Group",
@@ -9475,19 +9475,19 @@
     "sqft": "",
     "price_total": "895",
     "price_per_bed": "447",
-    "availability": "Immediate Move-In :  Move-In Today!",
+    "availability": "Available August 2027",
     "url": "https://ugroupcu.com/property-details/511-513-s-elm-champaign",
     "photo_url": "https://admin.ugroupcu.com/property_images/property/thumb/e303dea71b8e7b3a814f254c0786324720190620_150849.jpg",
-    "availability_summary": "Immediate Move-In! Move-In Today!",
+    "availability_summary": "Available August 2027",
     "tagline": "",
     "description": "Spacious 2-bedroom, unfurnished apartments located near the Champaign Public Library and within walking distance to both downtown Champaign and the UIUC campus, making them a popular choice among graduate students. Each unit features either a private balcony (top floor) or a patio (first floor) for added outdoor space. For more information, virtual tours, and pricing, please email Danielles@ugroupcu.com . Please note: A completed rental application is required before scheduling a tour of our off-campus units. Each unit features either a private balcony (top floor) or a patio (first floor), offering additional outdoor space. The apartments are approximately 774 square feet and include hardwood flooring. On-site laundry is available, and parking options include detached garages and off-street parking.",
     "amenities": "Onsite Laundry, Off Street Parking Available, Private Balconies, Private Patios, Secure Building, 24-Hour Maintenance, Unfurnished",
-    "lease_dates": "Immediate Move-In :  Move-In Today!",
+    "lease_dates": "Available August 2027",
     "utility_fees": "",
     "brochure_url": "https://admin.ugroupcu.com/property_images/property/floorplan/f8dcf42995f44646cbf5e5dde3a9b3ee511_elm_2_bedroom-floorplan--1-.jpg",
     "lat": "40.110423",
     "lng": "-88.2504189",
-    "text": "511-513 S. Elm, Champaign, IL, 61820. 2 bedrooms: 2 bed, 1 bath. Price: $447/bed per month, $895/month total. Availability: Immediate Move-In :  Move-In Today!. Area: West Campus, Off Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/511-513-s-elm-champaign"
+    "text": "511-513 S. Elm, Champaign, IL, 61820. 2 bedrooms: 2 bed, 1 bath. Price: $447/bed per month, $895/month total. Availability: Available August 2027. Area: West Campus, Off Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/511-513-s-elm-champaign"
   },
   {
     "company": "Universities Group",
@@ -9670,6 +9670,32 @@
     "lat": "40.118010",
     "lng": "-88.251060",
     "text": "507 W. Church St., Champaign, IL, 61820. 1 Bedroom: 1 bed, 1 bath. Price: $830/bed per month, $830/month total. Availability: Leased. Area: Downtown Champaign, Off Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/507-w-church-st-champaign"
+  },
+  {
+    "company": "Universities Group",
+    "address": "1005 S. Sixth, Champaign, IL, 61820",
+    "area": "South Campus (Champaign), West Campus",
+    "property_type": "Apartment",
+    "roommate_match": false,
+    "unit_type": "Luxury 1 bedroom",
+    "beds": "1",
+    "baths": "1",
+    "sqft": "",
+    "price_total": "1295",
+    "price_per_bed": "1295",
+    "availability": "Available January 2027",
+    "url": "https://ugroupcu.com/property-details/1005-s-sixth-champaign",
+    "photo_url": "https://admin.ugroupcu.com/property_images/property/thumb/284828628970bd9f4dbb238caec9aa52IMG_0378_79_80.jpg",
+    "availability_summary": "Brand new renovation!",
+    "tagline": "Historical Landmark!",
+    "description": "The best location of any apartment building on campus! The absolute closest to UI Quad. Adjacent to Business School, right by Education, Law, ARC, Art/Architecture. This historic building is one of our most popular, and now it is completely renovated from top to bottom. A true rare find must see! Closest apartments to campus. The historic building is spacious and is fully renovated - pictures coming soon! Three-minute walk to Gies College of Business!",
+    "amenities": "Onsite Laundry, Off Street Parking Available, 24-Hour Maintenance, Furnished",
+    "lease_dates": "Available January 2027",
+    "utility_fees": "",
+    "brochure_url": "https://admin.ugroupcu.com/property_images/property/floorplan/91ce41fc8d6220dac207a5d030fafe1b1005_sixth_1_bedroom-layout1.jpg",
+    "lat": "40.106248",
+    "lng": "-88.230760",
+    "text": "1005 S. Sixth, Champaign, IL, 61820. Luxury 1 bedroom: 1 bed, 1 bath. Price: $1295/bed per month, $1295/month total. Availability: Available January 2027. Area: South Campus (Champaign), West Campus. Company: Universities Group. Link: https://ugroupcu.com/property-details/1005-s-sixth-champaign"
   },
   {
     "company": "Universities Group",
