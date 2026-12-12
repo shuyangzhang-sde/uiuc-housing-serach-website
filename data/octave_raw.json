@@ -9,8 +9,8 @@
     "beds": "1",
     "baths": "1",
     "sqft": "547",
-    "price_total": "1869",
-    "price_per_bed": "1869",
+    "price_total": "1899",
+    "price_per_bed": "1899",
     "availability": "Leased",
     "url": "https://liveatoctave.com/floor-plans/",
     "photo_url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%201200'%3E%3C/svg%3E",
@@ -18,7 +18,7 @@
     "tagline": "",
     "description": "",
     "amenities": "",
-    "text": "210 S Fourth Street, Champaign. A1: 1 bed, 1 bath, 547 sqft. Price: $1869/bed per month, $1869/month total. Availability: Leased. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
+    "text": "210 S Fourth Street, Champaign. A1: 1 bed, 1 bath, 547 sqft. Price: $1899/bed per month, $1899/month total. Availability: Leased. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
   },
   {
     "company": "Octave",
@@ -30,8 +30,8 @@
     "beds": "1",
     "baths": "1",
     "sqft": "550",
-    "price_total": "1839",
-    "price_per_bed": "1839",
+    "price_total": "1849",
+    "price_per_bed": "1849",
     "availability": "Available August 2026",
     "url": "https://liveatoctave.com/floor-plans/",
     "photo_url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%201200'%3E%3C/svg%3E",
@@ -39,7 +39,7 @@
     "tagline": "",
     "description": "",
     "amenities": "",
-    "text": "210 S Fourth Street, Champaign. A2: 1 bed, 1 bath, 550 sqft. Price: $1839/bed per month, $1839/month total. Availability: Available August 2026. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
+    "text": "210 S Fourth Street, Champaign. A2: 1 bed, 1 bath, 550 sqft. Price: $1849/bed per month, $1849/month total. Availability: Available August 2026. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
   },
   {
     "company": "Octave",
@@ -156,8 +156,8 @@
     "beds": "4",
     "baths": "4",
     "sqft": "1423",
-    "price_total": "3996",
-    "price_per_bed": "999",
+    "price_total": "4316",
+    "price_per_bed": "1079",
     "availability": "Available August 2026",
     "url": "https://liveatoctave.com/floor-plans/",
     "photo_url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%201200'%3E%3C/svg%3E",
@@ -165,7 +165,7 @@
     "tagline": "",
     "description": "",
     "amenities": "",
-    "text": "210 S Fourth Street, Champaign. D1: 4 bed, 4 bath, 1423 sqft. Price: $999/bed per month, $3996/month total. Availability: Available August 2026. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
+    "text": "210 S Fourth Street, Champaign. D1: 4 bed, 4 bath, 1423 sqft. Price: $1079/bed per month, $4316/month total. Availability: Available August 2026. Company: Octave. Link: https://liveatoctave.com/floor-plans/"
   },
   {
     "company": "Octave",
