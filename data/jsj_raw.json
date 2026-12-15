@@ -33,8 +33,8 @@
     "beds": "1",
     "baths": "1",
     "sqft": "550",
-    "price_total": "945",
-    "price_per_bed": "945",
+    "price_total": "915-945",
+    "price_per_bed": "915-945",
     "availability": "Available August 17, 2028",
     "url": "https://jsjproperty.appfolio.com/listings/detail/ee51076b-7809-47c1-aede-d9d3c2ab4530",
     "photo_url": "https://images.cdn.appfolio.com/jsjproperty/images/f93e73f3-b799-4258-b9f9-b957235c11e0/medium.png",
@@ -45,7 +45,7 @@
     "utility_fees": "Water, Gas, Internet, Sewer, Trash",
     "lat": 40.113359,
     "lng": -88.2204206,
-    "text": "106 North Gregory Street, Urbana. 1 Bed / 1 Bath (Unit 7): 1 bed, 1 bath. Price: $945/bed per month, $945/month total. Availability: Available August 17, 2028. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/ee51076b-7809-47c1-aede-d9d3c2ab4530"
+    "text": "106 North Gregory Street, Urbana. 1 Bed / 1 Bath (Unit 7): 1 bed, 1 bath. Price: $915-945/bed per month, $915-945/month total (2 units). Availability: Available August 17, 2028. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/ee51076b-7809-47c1-aede-d9d3c2ab4530"
   },
   {
     "company": "JSJ Property Management",
