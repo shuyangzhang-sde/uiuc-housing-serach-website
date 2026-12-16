@@ -1,84 +1,84 @@
 {
-  "completed_at": "2026-12-15T09:25:31+00:00",
-  "last_data_change_at": "2026-12-15T09:25:31+00:00",
-  "run_id": "49506445589.1",
+  "completed_at": "2026-12-16T05:35:34+00:00",
+  "last_data_change_at": "2026-12-16T05:35:34+00:00",
+  "run_id": "49726865521.1",
   "schedule": {
     "cron": "0 6 * * *",
     "timezone": "America/Chicago"
   },
   "schema_version": 1,
-  "snapshot_date": "2026-12-15",
-  "snapshot_sha256": "65ca3ca89f22b6ca10da09efb4e93967cb52da58433024c23082d60b2cbca163",
+  "snapshot_date": "2026-12-16",
+  "snapshot_sha256": "5f029092f92011b66038b62bb0fab89e25f1f22922c198387ba3520a0d3f1abe",
   "sources": {
     "bankier": {
       "attempts": 1,
       "company": "Bankier Apartments",
-      "last_attempt_at": "2026-12-15T09:20:40+00:00",
-      "last_successful_check_at": "2026-12-15T09:20:40+00:00",
+      "last_attempt_at": "2026-12-16T05:30:40+00:00",
+      "last_successful_check_at": "2026-12-16T05:30:40+00:00",
       "listing_count": 22,
       "status": "success"
     },
     "green_street": {
       "attempts": 1,
       "company": "Green Street Realty",
-      "last_attempt_at": "2026-12-15T09:21:44+00:00",
-      "last_successful_check_at": "2026-12-15T09:21:44+00:00",
+      "last_attempt_at": "2026-12-16T05:31:45+00:00",
+      "last_successful_check_at": "2026-12-16T05:31:45+00:00",
       "listing_count": 531,
       "status": "success"
     },
     "jsj": {
       "attempts": 1,
       "company": "JSJ Property Management",
-      "last_attempt_at": "2026-12-15T09:21:44+00:00",
-      "last_successful_check_at": "2026-12-15T09:21:44+00:00",
-      "listing_count": 74,
+      "last_attempt_at": "2026-12-16T05:31:46+00:00",
+      "last_successful_check_at": "2026-12-16T05:31:46+00:00",
+      "listing_count": 73,
       "status": "success"
     },
     "mhm": {
       "attempts": 1,
       "company": "MHM Properties",
-      "last_attempt_at": "2026-12-15T09:24:48+00:00",
-      "last_successful_check_at": "2026-12-15T09:24:48+00:00",
+      "last_attempt_at": "2026-12-16T05:34:51+00:00",
+      "last_successful_check_at": "2026-12-16T05:34:51+00:00",
       "listing_count": 37,
       "status": "success"
     },
     "octave": {
       "attempts": 1,
       "company": "Octave",
-      "last_attempt_at": "2026-12-15T09:24:49+00:00",
-      "last_successful_check_at": "2026-12-15T09:24:49+00:00",
+      "last_attempt_at": "2026-12-16T05:34:52+00:00",
+      "last_successful_check_at": "2026-12-16T05:34:52+00:00",
       "listing_count": 11,
       "status": "success"
     },
     "roland": {
       "attempts": 1,
       "company": "Roland Realty",
-      "last_attempt_at": "2026-12-15T09:25:19+00:00",
-      "last_successful_check_at": "2026-12-15T09:25:19+00:00",
+      "last_attempt_at": "2026-12-16T05:35:23+00:00",
+      "last_successful_check_at": "2026-12-16T05:35:23+00:00",
       "listing_count": 102,
       "status": "success"
     },
     "seven07": {
       "attempts": 1,
       "company": "Seven07",
-      "last_attempt_at": "2026-12-15T09:25:20+00:00",
-      "last_successful_check_at": "2026-12-15T09:25:20+00:00",
+      "last_attempt_at": "2026-12-16T05:35:23+00:00",
+      "last_successful_check_at": "2026-12-16T05:35:23+00:00",
       "listing_count": 12,
       "status": "success"
     },
     "smile": {
       "attempts": 1,
       "company": "Smile Student Living",
-      "last_attempt_at": "2026-12-15T09:25:21+00:00",
-      "last_successful_check_at": "2026-12-15T09:25:21+00:00",
+      "last_attempt_at": "2026-12-16T05:35:24+00:00",
+      "last_successful_check_at": "2026-12-16T05:35:24+00:00",
       "listing_count": 140,
       "status": "success"
     },
     "universities_group": {
       "attempts": 1,
       "company": "Universities Group",
-      "last_attempt_at": "2026-12-15T09:25:30+00:00",
-      "last_successful_check_at": "2026-12-15T09:25:30+00:00",
+      "last_attempt_at": "2026-12-16T05:35:34+00:00",
+      "last_successful_check_at": "2026-12-16T05:35:34+00:00",
       "listing_count": 392,
       "status": "success"
     }
