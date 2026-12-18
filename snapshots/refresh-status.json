@@ -1,84 +1,84 @@
 {
-  "completed_at": "2026-12-17T17:38:08+00:00",
-  "last_data_change_at": "2026-12-17T17:38:08+00:00",
-  "run_id": "50114786299.1",
+  "completed_at": "2026-12-18T17:20:53+00:00",
+  "last_data_change_at": "2026-12-18T17:20:53+00:00",
+  "run_id": "50347192272.1",
   "schedule": {
     "cron": "0 6 * * *",
     "timezone": "America/Chicago"
   },
   "schema_version": 1,
-  "snapshot_date": "2026-12-17",
-  "snapshot_sha256": "5aa9a010ffacadacac9a13f0c1c0ca1a72bb8f409c6cb3feac9e3020f7b35198",
+  "snapshot_date": "2026-12-18",
+  "snapshot_sha256": "5e9b4425cb50d915ed5ecb518efcbdc12693273fabbf90ddc8c932755c126336",
   "sources": {
     "bankier": {
       "attempts": 1,
       "company": "Bankier Apartments",
-      "last_attempt_at": "2026-12-17T17:33:24+00:00",
-      "last_successful_check_at": "2026-12-17T17:33:24+00:00",
+      "last_attempt_at": "2026-12-18T17:16:08+00:00",
+      "last_successful_check_at": "2026-12-18T17:16:08+00:00",
       "listing_count": 22,
       "status": "success"
     },
     "green_street": {
       "attempts": 1,
       "company": "Green Street Realty",
-      "last_attempt_at": "2026-12-17T17:34:27+00:00",
-      "last_successful_check_at": "2026-12-17T17:34:27+00:00",
-      "listing_count": 534,
+      "last_attempt_at": "2026-12-18T17:17:11+00:00",
+      "last_successful_check_at": "2026-12-18T17:17:11+00:00",
+      "listing_count": 532,
       "status": "success"
     },
     "jsj": {
       "attempts": 1,
       "company": "JSJ Property Management",
-      "last_attempt_at": "2026-12-17T17:34:28+00:00",
-      "last_successful_check_at": "2026-12-17T17:34:28+00:00",
-      "listing_count": 73,
+      "last_attempt_at": "2026-12-18T17:17:12+00:00",
+      "last_successful_check_at": "2026-12-18T17:17:12+00:00",
+      "listing_count": 72,
       "status": "success"
     },
     "mhm": {
       "attempts": 1,
       "company": "MHM Properties",
-      "last_attempt_at": "2026-12-17T17:37:28+00:00",
-      "last_successful_check_at": "2026-12-17T17:37:28+00:00",
+      "last_attempt_at": "2026-12-18T17:20:10+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:10+00:00",
       "listing_count": 37,
       "status": "success"
     },
     "octave": {
       "attempts": 1,
       "company": "Octave",
-      "last_attempt_at": "2026-12-17T17:37:29+00:00",
-      "last_successful_check_at": "2026-12-17T17:37:29+00:00",
+      "last_attempt_at": "2026-12-18T17:20:11+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:11+00:00",
       "listing_count": 11,
       "status": "success"
     },
     "roland": {
       "attempts": 1,
       "company": "Roland Realty",
-      "last_attempt_at": "2026-12-17T17:37:59+00:00",
-      "last_successful_check_at": "2026-12-17T17:37:59+00:00",
+      "last_attempt_at": "2026-12-18T17:20:42+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:42+00:00",
       "listing_count": 102,
       "status": "success"
     },
     "seven07": {
       "attempts": 1,
       "company": "Seven07",
-      "last_attempt_at": "2026-12-17T17:38:00+00:00",
-      "last_successful_check_at": "2026-12-17T17:38:00+00:00",
+      "last_attempt_at": "2026-12-18T17:20:43+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:43+00:00",
       "listing_count": 12,
       "status": "success"
     },
     "smile": {
       "attempts": 1,
       "company": "Smile Student Living",
-      "last_attempt_at": "2026-12-17T17:38:00+00:00",
-      "last_successful_check_at": "2026-12-17T17:38:00+00:00",
+      "last_attempt_at": "2026-12-18T17:20:44+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:44+00:00",
       "listing_count": 142,
       "status": "success"
     },
     "universities_group": {
       "attempts": 1,
       "company": "Universities Group",
-      "last_attempt_at": "2026-12-17T17:38:08+00:00",
-      "last_successful_check_at": "2026-12-17T17:38:08+00:00",
+      "last_attempt_at": "2026-12-18T17:20:53+00:00",
+      "last_successful_check_at": "2026-12-18T17:20:53+00:00",
       "listing_count": 394,
       "status": "success"
     }
