@@ -169,30 +169,6 @@
   },
   {
     "company": "JSJ Property Management",
-    "address": "1322 Alms Dr, Champaign",
-    "area": "",
-    "property_type": "Apartment",
-    "roommate_match": false,
-    "unit_type": "3 Bedroom",
-    "beds": "3",
-    "baths": "1",
-    "sqft": "1400",
-    "price_total": "1395",
-    "price_per_bed": "465",
-    "availability": "Available now",
-    "url": "https://jsjproperty.appfolio.com/listings/detail/138bfc1e-06f4-4e64-b82c-a73b91f20204",
-    "photo_url": "https://images.cdn.appfolio.com/jsjproperty/images/45a04434-1c6d-4855-a7ec-e11917f2d9a1/medium.jpg",
-    "availability_summary": "Available now",
-    "tagline": "1322 Alms Dr",
-    "description": "Discover the perfect blend of classic charm, spacious living, and a fantastic location in this beautiful brick duplex just minutes from Hessel Park in Champaign! Step inside to find stunning hardwood floors, abundant natural light, and an exceptionally spacious layout. The oversized living room measures an impressive 20' x 15', providing plenty of room to relax or entertain. The generous 17' x 14' primary bedroom offers a comfortable retreat, while the additional bedrooms provide ample space and flexibility. The kitchen features beautiful wood cabinetry and plenty of cabinet and counter space, making it both functional and inviting. Additional conveniences include washer and dryer hookups and a private basement offering plenty of extra storage space. Enjoy a desirable location near Hessel Park, downtown Champaign, local dining, shopping, and the University of Illinois campus. With its timeless character, generous living spaces, and convenient location, this home is truly a must-see! Don't miss out on this incredible opportunity \u2014 contact us today to schedule your showing! JSJ Property Management 302 W. Springfield Ave. Champaign, IL 61820 217-352-5509 jsjmanagement.com Equal Housing Opportunity",
-    "amenities": "Free parking, Garage, Porch, Refrigerator, Hardwood floors, Vinyl floors, Pantry, Duplex, Basement, Walk-in shower, Champaign, Window AC, Gas Stove, Washer/Dryer in Unit, Detached Garage, 1 car garage, Hessel Park",
-    "utility_fees": "",
-    "lat": 40.1001778,
-    "lng": -88.2472789,
-    "text": "1322 Alms Dr, Champaign. 3 Bedroom: 3 bed, 1 bath. Price: $465/bed per month, $1395/month total. Availability: Available now. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/138bfc1e-06f4-4e64-b82c-a73b91f20204"
-  },
-  {
-    "company": "JSJ Property Management",
     "address": "1404 N McKinley Ave, Champaign",
     "area": "",
     "property_type": "Apartment",
@@ -320,7 +296,7 @@
     "unit_type": "Remodel",
     "beds": "3",
     "baths": "1.5",
-    "sqft": "1000",
+    "sqft": "1200",
     "price_total": "1435",
     "price_per_bed": "478",
     "availability": "Available now",
@@ -333,7 +309,7 @@
     "utility_fees": "",
     "lat": 40.1086736,
     "lng": -88.2775945,
-    "text": "1801 W John St, Champaign. Remodel: 3 bed, 1.5 bath. Price: $478/bed per month, $1435/month total. Availability: Available now. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/8e55431f-ce64-4438-aa74-28a234959066"
+    "text": "1801 W John St, Champaign. Remodel: 3 bed, 1.5 bath. Price: $478/bed per month, $1435/month total (2 units). Availability: Available now. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/8e55431f-ce64-4438-aa74-28a234959066"
   },
   {
     "company": "JSJ Property Management",
@@ -358,6 +334,30 @@
     "lat": 40.1299598,
     "lng": -88.2196998,
     "text": "1905 N Lincoln Ave Unit 127, Urbana. 4 Bedroom: 4 bed, 4 bath. Price: $474/bed per month, $1895/month total. Availability: Available August 17, 2027. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/192dab92-4863-452c-b583-562704d8417d"
+  },
+  {
+    "company": "JSJ Property Management",
+    "address": "2009 Bruce Dr, Urbana",
+    "area": "",
+    "property_type": "Apartment",
+    "roommate_match": false,
+    "unit_type": "2 Bedroom",
+    "beds": "2",
+    "baths": "1",
+    "sqft": "1010",
+    "price_total": "960",
+    "price_per_bed": "480",
+    "availability": "Available February 1, 2027",
+    "url": "https://jsjproperty.appfolio.com/listings/detail/9ee8e447-bee7-4073-abab-7751f9cd923f",
+    "photo_url": "https://images.cdn.appfolio.com/jsjproperty/images/9bb79550-dcc1-4672-9088-355beba978b5/medium.jpg",
+    "availability_summary": "Available February 2027",
+    "tagline": "2009 Bruce",
+    "description": "Cozy 2 bed, 1 bath duplex located in Urbana featuring an attached garage. This charming home offers a comfortable layout in a convenient location. Don\u2019t miss out! Call today to schedule your tour! JSJ Property Management Inc 302 W. Springfield Ave Champaign, IL 61820 217-352-5509 Equal Housing Opportunity",
+    "amenities": "",
+    "utility_fees": "Lawncare",
+    "lat": 40.0925481,
+    "lng": -88.1931887,
+    "text": "2009 Bruce Dr, Urbana. 2 Bedroom: 2 bed, 1 bath. Price: $480/bed per month, $960/month total. Availability: Available February 1, 2027. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/9ee8e447-bee7-4073-abab-7751f9cd923f"
   },
   {
     "company": "JSJ Property Management",
@@ -1417,7 +1417,7 @@
   },
   {
     "company": "JSJ Property Management",
-    "address": "615 W Healey, Champaign",
+    "address": "615 W Healey St, Champaign",
     "area": "",
     "property_type": "Apartment",
     "roommate_match": false,
@@ -1437,7 +1437,7 @@
     "utility_fees": "Water, Sewer, Lawncare, Trash",
     "lat": 40.1113718,
     "lng": -88.2535861,
-    "text": "615 W Healey, Champaign. 1b/1b: 1 bed, 1 bath. Price: $695/bed per month, $695/month total. Availability: Available now. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/30d32c94-a147-4cae-aaea-ecee17e9bb3d"
+    "text": "615 W Healey St, Champaign. 1b/1b: 1 bed, 1 bath. Price: $695/bed per month, $695/month total. Availability: Available now. Company: JSJ Property Management. Link: https://jsjproperty.appfolio.com/listings/detail/30d32c94-a147-4cae-aaea-ecee17e9bb3d"
   },
   {
     "company": "JSJ Property Management",
