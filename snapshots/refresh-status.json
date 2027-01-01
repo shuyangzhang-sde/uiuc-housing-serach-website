@@ -1,84 +1,84 @@
 {
-  "completed_at": "2026-12-31T19:29:42+00:00",
-  "last_data_change_at": "2026-12-31T19:29:42+00:00",
-  "run_id": "53024843415.1",
+  "completed_at": "2027-01-01T19:26:17+00:00",
+  "last_data_change_at": "2027-01-01T19:26:17+00:00",
+  "run_id": "53186957511.1",
   "schedule": {
     "cron": "0 6 * * *",
     "timezone": "America/Chicago"
   },
   "schema_version": 1,
-  "snapshot_date": "2026-12-31",
-  "snapshot_sha256": "d60dbdf58382a262b7c113ddef58092b955f4c2d726790b375c292decb9bd1b9",
+  "snapshot_date": "2027-01-01",
+  "snapshot_sha256": "5ff7042d1a401e7cb99e91238bee4c768e88555d712cf3d13cdfcac4ab8cbe0e",
   "sources": {
     "bankier": {
       "attempts": 1,
       "company": "Bankier Apartments",
-      "last_attempt_at": "2026-12-31T19:25:00+00:00",
-      "last_successful_check_at": "2026-12-31T19:25:00+00:00",
+      "last_attempt_at": "2027-01-01T19:21:38+00:00",
+      "last_successful_check_at": "2027-01-01T19:21:38+00:00",
       "listing_count": 22,
       "status": "success"
     },
     "green_street": {
       "attempts": 1,
       "company": "Green Street Realty",
-      "last_attempt_at": "2026-12-31T19:26:03+00:00",
-      "last_successful_check_at": "2026-12-31T19:26:03+00:00",
+      "last_attempt_at": "2027-01-01T19:22:41+00:00",
+      "last_successful_check_at": "2027-01-01T19:22:41+00:00",
       "listing_count": 533,
       "status": "success"
     },
     "jsj": {
       "attempts": 1,
       "company": "JSJ Property Management",
-      "last_attempt_at": "2026-12-31T19:26:03+00:00",
-      "last_successful_check_at": "2026-12-31T19:26:03+00:00",
+      "last_attempt_at": "2027-01-01T19:22:42+00:00",
+      "last_successful_check_at": "2027-01-01T19:22:42+00:00",
       "listing_count": 73,
       "status": "success"
     },
     "mhm": {
       "attempts": 1,
       "company": "MHM Properties",
-      "last_attempt_at": "2026-12-31T19:28:59+00:00",
-      "last_successful_check_at": "2026-12-31T19:28:59+00:00",
+      "last_attempt_at": "2027-01-01T19:25:36+00:00",
+      "last_successful_check_at": "2027-01-01T19:25:36+00:00",
       "listing_count": 37,
       "status": "success"
     },
     "octave": {
       "attempts": 1,
       "company": "Octave",
-      "last_attempt_at": "2026-12-31T19:28:59+00:00",
-      "last_successful_check_at": "2026-12-31T19:28:59+00:00",
+      "last_attempt_at": "2027-01-01T19:25:37+00:00",
+      "last_successful_check_at": "2027-01-01T19:25:37+00:00",
       "listing_count": 11,
       "status": "success"
     },
     "roland": {
       "attempts": 1,
       "company": "Roland Realty",
-      "last_attempt_at": "2026-12-31T19:29:30+00:00",
-      "last_successful_check_at": "2026-12-31T19:29:30+00:00",
+      "last_attempt_at": "2027-01-01T19:26:07+00:00",
+      "last_successful_check_at": "2027-01-01T19:26:07+00:00",
       "listing_count": 102,
       "status": "success"
     },
     "seven07": {
       "attempts": 1,
       "company": "Seven07",
-      "last_attempt_at": "2026-12-31T19:29:31+00:00",
-      "last_successful_check_at": "2026-12-31T19:29:31+00:00",
+      "last_attempt_at": "2027-01-01T19:26:07+00:00",
+      "last_successful_check_at": "2027-01-01T19:26:07+00:00",
       "listing_count": 12,
       "status": "success"
     },
     "smile": {
       "attempts": 1,
       "company": "Smile Student Living",
-      "last_attempt_at": "2026-12-31T19:29:31+00:00",
-      "last_successful_check_at": "2026-12-31T19:29:31+00:00",
+      "last_attempt_at": "2027-01-01T19:26:08+00:00",
+      "last_successful_check_at": "2027-01-01T19:26:08+00:00",
       "listing_count": 130,
       "status": "success"
     },
     "universities_group": {
       "attempts": 1,
       "company": "Universities Group",
-      "last_attempt_at": "2026-12-31T19:29:41+00:00",
-      "last_successful_check_at": "2026-12-31T19:29:41+00:00",
+      "last_attempt_at": "2027-01-01T19:26:17+00:00",
+      "last_successful_check_at": "2027-01-01T19:26:17+00:00",
       "listing_count": 395,
       "status": "success"
     }
